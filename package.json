@@ -1,0 +1,21 @@
+{
+  "name": "mini-api",
+  "version": "1.0.0",
+  "description": "App de inspeccion PIT para compania de transporte",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "pit",
+    "inspeccion",
+    "transporte",
+    "render"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
